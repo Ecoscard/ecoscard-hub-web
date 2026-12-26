@@ -130,3 +130,71 @@ h2 { font-size: clamp(36px,3.4vw,49px); line-height: 1.04; letter-spacing: -.07e
  html { scroll-behavior: auto; }
  *,*::after,*::before { transition: none !important; }
 }
+
+/* IA.Ecoscard — a autenticação e o chat ficam no espaço da organização. */
+.atalho-ia { color: var(--turquesa); display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.assistente {
+  background: radial-gradient(ellipse 235px 155px at max(12%, calc(50% - 500px)) 50%, #bde7df, transparent), #e6f2ee;
+  border-bottom: 1px solid #cbdcd7;
+  scroll-margin-top: 12px;
+}
+.painel-ia {
+  display: grid;
+  grid-template-columns: clamp(152px,16vw,210px) 1fr max-content;
+  gap: clamp(22px,3vw,54px);
+  align-items: center;
+  padding-block: 24px;
+}
+.icone-ia img { display: block; width: 100%; height: auto; filter: drop-shadow(0 8px 8px #05253224); }
+.chamada-ia h2 { color: var(--marinho); font-size: clamp(31px,3vw,43px); letter-spacing: -.06em; }
+.chamada-ia p { margin-top: 9px; max-width: 440px; font-size: 16px; line-height: 1.45; }
+.acesso-ia { display: grid; gap: 10px; }
+.perguntar {
+  display: inline-flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  background: var(--marinho);
+  color: white;
+  min-height: 52px;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-weight: 650;
+  font-size: 16px;
+  line-height: 1.3;
+  text-align: center;
+}
+.perguntar span { font-size: 20px; color: #6ce7d6; line-height: 1; }
+.perguntar:hover { background: #0a484e; }
+.acesso-ia p { color: #355956; font-size: 12px; line-height: 1.4; display: flex; align-items: center; justify-content: center; gap: 5px; }
+.acesso-ia svg { flex-shrink: 0; }
+@media (max-width: 900px) {
+  .painel-ia { grid-template-columns: 125px 1fr max-content; gap: 20px; }
+  .chamada-ia p { font-size: 14px; }
+  .perguntar { font-size: 15px; padding-inline: 14px; }
+}
+@media (min-width:641px) and (max-width:790px) {
+  .barra { gap: 14px; }
+  .marca-oficial { width: 145px; }
+  .nav { gap: 14px; }
+  .nav a,.membros { font-size: 12px; }
+  .membros { padding-inline: 9px; gap: 5px; }
+}
+@media (max-width: 740px) {
+  .assistente { background: radial-gradient(ellipse 140px 100px at 14% 35%, #bde7df,transparent),#e6f2ee; }
+  .painel-ia { grid-template-columns: minmax(86px,25%) 1fr; gap: 18px 14px; }
+  .icone-ia { max-width: 150px; }
+  .chamada-ia h2 { font-size: 29px; }
+  .chamada-ia p { font-size: 14px; line-height: 1.4; margin-top: 6px; }
+  .acesso-ia { grid-column: 1 / -1; gap: 8px; }
+  .perguntar { min-height: 48px; }
+}
+@media (max-width:640px) {
+  .nav { justify-content: space-between; gap: 8px; }
+}
+@media (max-width:370px) {
+  .marca-oficial { width: 123px; }
+  .membros { font-size: 11px; gap: 5px; padding-inline: 7px; }
+  .nav a { font-size: 12px; }
+  .atalho-ia svg { display: none; }
+}
