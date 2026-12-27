@@ -49,7 +49,11 @@ function exibirCurso() {
 function iniciarAulas() {
   modulos.forEach(modulo => vincular(modulo, modulo));
   window.addEventListener("hashchange", exibirCurso);
-  curso.addEventListener("close", () => {
+  // O evento close pode chegar depois de Voltar e Avançar. Só a ação do
+  // usuário deve mudar o histórico, nunca o fechamento feito por exibirCurso.
+  function fecharCurso(event) {
+    event.preventDefault();
+    curso.close();
     if (location.hash !== curso.dataset.hash) return;
     if (history.state?.curso === location.hash) {
       history.back();
@@ -58,12 +62,16 @@ function iniciarAulas() {
       history.replaceState(null, "", location.pathname + location.search + "#treinamentos");
       document.querySelector("#treinamentos").scrollIntoView();
     }
-  });
+  }
+  curso.addEventListener("cancel", fecharCurso);
+  curso.addEventListener("submit", fecharCurso);
   for (const janela of [curso, busca]) {
     janela.addEventListener("click", event => {
       if (event.target !== janela) return;
       const { left, top, right, bottom } = janela.getBoundingClientRect();
-      if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) janela.close();
+      if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+        janela.querySelector("form").requestSubmit();
+      }
     });
   }
   exibirCurso();
