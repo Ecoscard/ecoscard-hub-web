@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img">
+<title>Tokenization Service</title>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="0.45" y2="1">
+<stop offset="0.0%" stop-color="#ffffffee"/>
+<stop offset="33.3%" stop-color="#ffffff77"/>
+<stop offset="66.7%" stop-color="#ffffff22"/>
+<stop offset="100.0%" stop-color="#ffffff77"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0.85">
+<stop offset="0.0%" stop-color="#ffffffa8"/>
+<stop offset="50.0%" stop-color="#ffffff0a"/>
+<stop offset="100.0%" stop-color="#ffffff40"/>
+</linearGradient>
+<filter id="depth" x="-50%" y="-50%" width="200%" height="210%" color-interpolation-filters="sRGB">
+<feDropShadow dx="1" dy="4" stdDeviation="3.7" flood-color="#060938" flood-opacity=".32"/>
+</filter>
+<linearGradient id="side" x1="0" y1="0" x2="1" y2="0.3">
+<stop offset="0.0%" stop-color="#de44fe"/>
+<stop offset="33.3%" stop-color="#b332f1"/>
+<stop offset="66.7%" stop-color="#520ab6"/>
+<stop offset="100.0%" stop-color="#280e7f"/>
+</linearGradient>
+<linearGradient id="pink" x1="0.1" y1="0" x2="0.9" y2="0.8">
+<stop offset="0.0%" stop-color="#ffd9ff"/>
+<stop offset="33.3%" stop-color="#ff70ce"/>
+<stop offset="66.7%" stop-color="#d341ff"/>
+<stop offset="100.0%" stop-color="#7c25ed"/>
+</linearGradient>
+</defs>
+<style>@media(max-width:47px){.detail{display:none}g{filter:none}}</style>
+<g transform="translate(0 49)" >
+<g filter="url(#depth)">
+<path d="M10 59L96 105L182 59V82Q182 86 177 89L101 130Q96 133 91 130L15 89Q10 86 10 82Z" fill="url(#side)" />
+<path d="M89 13Q96 10 103 13L178 54Q187 60 178 66L103 107Q96 111 89 107L14 66Q5 60 14 54ZM96 39L56 60L96 81L136 60Z" fill="url(#pink)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round" fill-rule="evenodd"/>
+<path d="M10 60L96 108V130L15 87Q10 86 10 82Z" fill="url(#shine)" />
+</g>
+</g>
+<g filter="url(#depth)">
+<path d="M10 59L96 105L182 59V82Q182 86 177 89L101 130Q96 133 91 130L15 89Q10 86 10 82Z" fill="url(#side)" />
+<path d="M89 13Q96 10 103 13L178 54Q187 60 178 66L103 107Q96 111 89 107L14 66Q5 60 14 54ZM96 39L56 60L96 81L136 60Z" fill="url(#pink)" stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round" fill-rule="evenodd"/>
+<path d="M10 60L96 108V130L15 87Q10 86 10 82Z" fill="url(#shine)" />
+</g>
+</svg>
