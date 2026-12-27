@@ -3,107 +3,269 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071b28">
+  <meta name="theme-color" content="#20192f">
   <meta name="description" content="Treinamentos, manuais, vídeos e downloads oficiais das soluções Ecoscard.">
   <title>hub.ecoscard | Treinamentos e downloads</title>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=ia1">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=fluent">
+  <link rel="stylesheet" href="styles.css?v=fluent">
+  <script src="hub.js?v=fluent" defer></script>
 </head>
 <body id="inicio">
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-  <header class="cabecalho">
-    <div class="limite barra">
-      <a href="#inicio" class="marca" aria-label="hub.ecoscard, início">
-        <span class="marca-reserva" aria-hidden="true">hub<span class="ponto">.</span>ecoscard</span>
-        <img class="marca-oficial" src="assets/marca-hub.png" alt="" onerror="this.hidden=true">
-      </a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="#treinamentos">Treinamentos</a>
-        <a href="#downloads">Downloads</a>
-        <a class="atalho-ia" href="https://github.com/login?return_to=%2Fcopilot%3Fspace%3DEcoscard%252F1" aria-label="IA.Ecoscard no GitHub">
-          <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M8 2C7 8 6 9 0 10c6 1 7 2 8 8 1-6 2-7 8-8-6-1-7-2-8-8Zm8-2c-.6 3-1 3.4-4 4 3 .6 3.4 1 4 4 .6-3 1-3.4 4-4-3-.6-3.4-1-4-4Z"/></svg>
-          IA.Ecoscard
-        </a>
-      </nav>
-      <a class="membros" href="https://github.com/Ecoscard">Acesso da equipe <span aria-hidden="true">↗</span></a>
-    </div>
+  <svg class="simbolos" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+    <symbol id="direita" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="externo" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="lupa" viewBox="0 0 24 24"><circle cx="13.8" cy="10" r="7.7"/><path d="m8.3 15.5-6 6"/></symbol>
+    <symbol id="fechar" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="pessoas" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3.8"/><path d="M2 16a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2c0 7-14 7-14 0ZM16 4a3.5 3.5 0 0 1 0 7m3 3h1a2 2 0 0 1 2 2c0 2-2 4-4 4"/></symbol>
+    <symbol id="manual" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 12h8m-8 5h6"/></symbol>
+    <symbol id="video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m10 8 6 4-6 4Z"/></symbol>
+    <symbol id="legendas" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 12h2m4 0h6M6 16h7m4 0h1"/></symbol>
+    <symbol id="baixar" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 20h16"/></symbol>
+    <symbol id="historico" viewBox="0 0 24 24"><path d="M3 4v5h5M3 9a9.4 9.4 0 1 1 0 6M12 7v5l4 2"/></symbol>
+    <symbol id="estrelas" viewBox="0 0 24 24"><path d="M9 4q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9ZM19 2q0 3 4 4-4 1-4 4-1-3-4-4 3-1 4-4Z"/></symbol>
+  </svg>
+
+  <header class="limite barra">
+    <a href="#inicio" class="marca" aria-label="hub.ecoscard, início">
+      <img src="assets/ecoscard.png" width="840" height="156" alt="Ecoscard">
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#treinamentos">Treinamentos</a>
+      <a href="#downloads">Downloads</a>
+      <a href="https://github.com/login?return_to=%2Fcopilot%3Fspace%3DEcoscard%252F1" aria-label="IA.Ecoscard no GitHub"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#estrelas"/></svg> IA.Ecoscard</a>
+    </nav>
+    <button class="pesquisar" type="button" aria-label="Pesquisar no hub" aria-haspopup="dialog" hidden><span>Pesquisar</span> <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#lupa"/></svg></button>
+    <a class="membros" href="https://github.com/Ecoscard">Área da equipe <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#pessoas"/></svg></a>
   </header>
 
   <main id="conteudo">
-    <section class="abertura" aria-labelledby="titulo">
-      <div class="limite abertura-conteudo">
-        <div class="apresentacao">
-          <h1 id="titulo">Treinamentos<br><em>e downloads.</em></h1>
-          <p>Manuais, vídeos e versões oficiais para quem utiliza as soluções Ecoscard.</p>
-          <div class="acoes">
-            <a class="primario" href="#treinamentos">Explorar treinamentos <span aria-hidden="true">↓</span></a>
-            <a class="secundario" href="#downloads">Ver downloads <span aria-hidden="true">→</span></a>
+    <section class="hero" aria-label="Destaques do hub">
+      <div class="hero-stage" aria-live="polite">
+        <div class="hero-slide suite" id="capa">
+          <div class="hero-art" aria-hidden="true">
+            <div class="icon-field">
+              <span class="prism kmip"><img src="assets/fluent/cryptoserver-kmip.svg" alt="" width="96" height="96"></span>
+              <span class="prism pix"><img src="assets/fluent/pix-spb.svg" alt="" width="96" height="96"></span>
+              <span class="prism portal"><img src="assets/fluent/hsm-gateway.svg" alt="" width="96" height="96"></span>
+              <span class="prism acs"><img src="assets/fluent/ecosacs-suite.svg" alt="" width="96" height="96"></span>
+              <span class="prism load"><img src="assets/fluent/keyload.svg" alt="" width="96" height="96"></span>
+              <span class="prism rkl"><img src="assets/fluent/ecosrkl.svg" alt="" width="96" height="96"></span>
+              <span class="prism token"><img src="assets/fluent/tokenization-service.svg" alt="" width="96" height="96"></span>
+              <span class="prism cards"><img src="assets/fluent/emv-migracao-private-label.svg" alt="" width="96" height="96"></span>
+              <span class="prism prep"><img src="assets/fluent/emv-dataprep.svg" alt="" width="96" height="96"></span>
+            </div>
+          </div>
+          <div class="hero-copy">
+            <span class="hero-label">hub.ecoscard</span>
+            <h1>Treinamentos<br>e downloads</h1>
+            <p>Consulte os manuais, assista às aulas e baixe as versões oficiais dos produtos Ecoscard.</p>
+            <div class="acoes">
+              <a class="primario" href="#treinamentos">Ver treinamentos</a>
+              <a class="link" href="#downloads">Downloads <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#baixar"/></svg></a>
+            </div>
           </div>
         </div>
       </div>
-      <img class="ilustracao" src="assets/nucleo-hsm.webp" alt="" fetchpriority="high" onerror="this.hidden=true">
-    </section>
-
-    <section class="assistente" id="ia-ecoscard" aria-labelledby="titulo-ia">
-      <div class="limite painel-ia">
-        <div class="icone-ia">
-          <img src="assets/ia-ecoscard.png" width="1536" height="1024" alt="" decoding="async">
+      <div class="hero-controls limite" hidden>
+        <button type="button" class="hero-prev" aria-label="Banner anterior">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        </button>
+        <div class="hero-picker">
+          <button type="button" class="hero-toggle" aria-label="Reproduzir apresentação">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path class="play" d="M6 5a1.4 1.4 0 0 1 2.2-1.2L20 10.9a1.3 1.3 0 0 1 0 2.2L8.2 20.2A1.4 1.4 0 0 1 6 19Z"/>
+              <g class="pause"><rect x="5" y="4" width="5.5" height="16" rx="1.8"/><rect x="13.5" y="4" width="5.5" height="16" rx="1.8"/></g>
+            </svg>
+          </button>
         </div>
-        <div class="chamada-ia">
-          <h2 id="titulo-ia">IA<span class="ponto">.</span>Ecoscard</h2>
-          <p>Consulte a documentação da equipe e tire dúvidas sobre produtos, erros e configurações.</p>
-        </div>
-        <div class="acesso-ia">
-          <a class="perguntar" href="https://github.com/login?return_to=%2Fcopilot%3Fspace%3DEcoscard%252F1" aria-describedby="restricao-ia">
-            Perguntar à IA Ecoscard <span aria-hidden="true">↗</span>
-          </a>
-          <p id="restricao-ia">
-            <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3"/></svg>
-            Só para membros da Ecoscard no GitHub
-          </p>
-        </div>
+        <button type="button" class="hero-next" aria-label="Próximo banner">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
       </div>
     </section>
 
     <section class="limite treinamentos" id="treinamentos" aria-labelledby="titulo-treinamentos">
       <div class="cabeca-secao">
-        <div><h2 id="titulo-treinamentos">Treinamentos</h2>
-        <p>Manuais em PDF e vídeos legendados por módulo.</p></div>
-        <a class="link-texto" href="https://github.com/Ecoscard/ecoscard-downloads#treinamento">Índice completo <span aria-hidden="true">↗</span></a>
+        <h2 id="titulo-treinamentos">Treinamentos por produto</h2>
+        <a class="link" href="https://github.com/Ecoscard/ecoscard-downloads#treinamento">Índice completo <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg></a>
       </div>
       <div class="modulos">
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#key-lifecycle-kmip">
-          <h3>Key Lifecycle KMIP</h3><p>Criação, cerimônia e gestão de chaves no vHSM.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#key-lifecycle-kmip"
+           data-produto="keylifecycle-kmip" data-versao="20.26.11.25">
+          <div class="arte keylifecycle-kmip" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/cryptoserver-kmip.svg" width="96" height="96" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>Key Lifecycle KMIP <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Crie e gerencie chaves simétricas e assimétricas e conduza cerimônias de chaves no vHSM.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">70 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">13 min 40 s</span></span>
+            </div>
+          </div>
         </a>
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#ecos-company">
-          <h3>Ecos Company</h3><p>Usuários, autenticação, políticas e Syslog.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#ecos-company"
+           data-produto="company" data-versao="20.26.11.25-r4" data-video="20.26.11.25-r3">
+          <div class="arte company" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/ecos-company.svg" width="96" height="96" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>Ecos Company <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Configure usuários, provedores de identidade, políticas de autenticação e Syslog.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">57 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">14 min 16 s</span></span>
+            </div>
+          </div>
         </a>
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#dataprep">
-          <h3>DataPrep</h3><p>Templates, certificados e preparação de dados EMV.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#dataprep"
+           data-produto="dataprep" data-versao="20.26.11.25">
+          <div class="arte dataprep" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/emv-dataprep.svg" width="96" height="96" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>DataPrep <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Cadastre templates e certificados EMV e prepare os dados dos cartões com chip.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">239 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">35 min 30 s</span></span>
+            </div>
+          </div>
         </a>
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#audit">
-          <h3>Audit</h3><p>Consulta de eventos e exportação de relatórios de auditoria.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#audit"
+           data-produto="audit" data-versao="20.26.11.25">
+          <div class="arte audit" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/audit.svg" width="96" height="96" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>Audit <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Filtre eventos por usuário e período, consulte os detalhes e exporte o relatório de auditoria.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">16 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">4 min 56 s</span></span>
+            </div>
+          </div>
         </a>
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-p11">
-          <h3>PIX e SPB P11</h3><p>Solicitação e acompanhamento de certificados PIX e SPB com PKCS#11.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-p11"
+           data-produto="pixspb-p11" data-versao="20.26.12.16">
+          <div class="arte pixspb-p11" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/pix-spb.svg" width="96" height="96" alt="">
+              <img class="plataforma" src="assets/fluent/cryptoserver-p11.svg" width="44" height="44" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>PIX e SPB P11 <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Gere a solicitação de certificado (CSR) e acompanhe a validade dos certificados com PKCS#11.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">32 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">9 min 03 s</span></span>
+            </div>
+          </div>
         </a>
-        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-kmip">
-          <h3>PIX e SPB KMIP</h3><p>Importação de certificados PFX e consulta de validade via KMIP.</p><span class="ir" aria-hidden="true">↗</span>
+        <a class="modulo" href="https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-kmip"
+           data-produto="pixspb-kmip" data-versao="20.26.12.25">
+          <div class="arte pixspb-kmip" aria-hidden="true">
+            <span class="produto">
+              <img src="assets/fluent/pix-spb.svg" width="96" height="96" alt="">
+              <img class="plataforma" src="assets/fluent/cryptoserver-kmip.svg" width="44" height="44" alt="">
+            </span>
+          </div>
+          <div class="resumo">
+            <h3>PIX e SPB KMIP <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></h3>
+            <p>Importe certificados em PFX, consulte os vencimentos e confira os participantes do STR via KMIP.</p>
+            <div class="dados">
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg> <span class="paginas">33 páginas</span></span>
+              <span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg> <span class="tempo">9 min 27 s</span></span>
+            </div>
+          </div>
         </a>
       </div>
     </section>
 
     <section id="downloads" class="downloads" aria-labelledby="titulo-downloads">
-      <div class="limite downloads-conteudo">
-        <div class="cabeca-secao"><div><h2 id="titulo-downloads">Downloads</h2><p>Encontre a aplicação e confira os arquivos da versão publicada.</p></div></div>
+      <div class="limite">
+        <h2 id="titulo-downloads">Downloads</h2>
         <div class="lista-download">
-          <a href="https://github.com/Ecoscard/ecoscard-downloads"><span><strong>Catálogo por aplicação</strong><small>Versão indicada, pacote e SHA-256 de cada produto.</small></span><span class="seta" aria-hidden="true">↗</span></a>
-          <a href="https://github.com/Ecoscard/ecoscard-downloads/releases"><span><strong>Histórico de versões</strong><small>Notas de release e arquivos disponíveis por publicação.</small></span><span class="seta" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Ecoscard/ecoscard-downloads">
+            <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#baixar"/></svg>
+            <div><h3>Catálogo por aplicação</h3><p>Baixe a versão atual e confira o SHA-256 de cada pacote.</p></div>
+            <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg>
+          </a>
+          <a href="https://github.com/Ecoscard/ecoscard-downloads/releases">
+            <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#historico"/></svg>
+            <div><h3>Histórico de versões</h3><p>Consulte as notas e os arquivos das versões anteriores.</p></div>
+            <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="assistente" id="ia-ecoscard" aria-labelledby="titulo-ia">
+      <div class="limite painel-ia">
+        <img src="assets/ia-ecoscard.png" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+        <div>
+          <h2 id="titulo-ia">IA.Ecoscard</h2>
+          <p>Consulte a documentação da equipe e tire dúvidas sobre produtos, erros e configurações.</p>
+        </div>
+        <div class="acesso-ia">
+          <a class="primario perguntar" href="https://github.com/login?return_to=%2Fcopilot%3Fspace%3DEcoscard%252F1" aria-describedby="restricao-ia">
+            Perguntar à IA Ecoscard <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg>
+          </a>
+          <p id="restricao-ia">Só para membros da Ecoscard no GitHub</p>
         </div>
       </div>
     </section>
   </main>
+  <footer class="limite rodape">
+    <a href="#inicio"><strong>hub.ecoscard</strong></a>
+    <a href="https://www.ecoscard.com.br/">Site da Ecoscard <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg></a>
+    <a href="https://github.com/Ecoscard">Ecoscard no GitHub <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg></a>
+  </footer>
 
-  <footer><div class="limite rodape"><span class="assinatura">hub<span class="ponto">.</span>ecoscard</span><a href="https://github.com/Ecoscard">Ecoscard no GitHub <span aria-hidden="true">↗</span></a></div></footer>
+  <template id="destaque">
+    <div class="hero-slide destaque">
+      <div class="hero-copy">
+        <span class="hero-label">Treinamento</span>
+        <h2></h2>
+        <p></p>
+        <div class="acoes"><a class="primario">Abrir treinamento <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#direita"/></svg></a></div>
+      </div>
+    </div>
+  </template>
+
+  <dialog class="curso" aria-labelledby="nome-curso" aria-describedby="descricao-curso">
+    <form method="dialog"><button aria-label="Fechar treinamento" class="fechar"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#fechar"/></svg></button></form>
+    <div class="arte"></div>
+    <div class="conteudo">
+      <h2 id="nome-curso"></h2>
+      <p id="descricao-curso"></p>
+      <div class="materiais">
+        <a class="pdf"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#manual"/></svg><span>Manual de referência<small></small></span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#baixar"/></svg></a>
+        <a class="mp4"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#video"/></svg><span>Vídeo de treinamento<small></small></span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#baixar"/></svg></a>
+        <a class="srt"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#legendas"/></svg><span>Legendas<small>SRT · Português</small></span><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#baixar"/></svg></a>
+      </div>
+      <a class="link catalogo">Ver versões e SHA-256 <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#externo"/></svg></a>
+    </div>
+  </dialog>
+
+  <dialog class="busca" aria-labelledby="titulo-busca">
+    <form method="dialog"><button aria-label="Fechar busca" class="fechar"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><use href="#fechar"/></svg></button></form>
+    <div class="conteudo">
+      <h2 id="titulo-busca">Pesquisar no hub</h2>
+      <input type="search" aria-label="Pesquisar treinamentos e downloads" placeholder="Produto ou assunto" autofocus>
+      <p role="status"></p>
+      <div class="resultados"></div>
+    </div>
+  </dialog>
 </body>
 </html>
