@@ -111,6 +111,7 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 .hero-picker .hero-dot { width: clamp(.9rem, 2vw, 1.55rem); }
 
 /* Os mesmos ícones identificam a vitrine, a busca, os cartões e as aulas. */
+.keylifecycle-p11 { --tom: #098d9c; --cor: #2355bc; }
 .keylifecycle-kmip { --tom: #4276ff; --cor: #5940e8; }
 .company { --tom: #a468fc; --cor: #5923bc; }
 .dataprep { --tom: #08bcf1; --cor: #2061dd; }
@@ -224,6 +225,13 @@ dialog .produto { width: clamp(5rem, 16vh, 7.5rem); }
 .resultados a { min-height: 3.25rem; padding: .5rem; border-radius: .5rem; }
 .resultados :is(.produto, .icone) { width: 2.1rem; height: 2.1rem; padding: .12rem; color: var(--blue); }
 
+@media (min-width: 621px) {
+  .modulo[data-produto="keylifecycle-p11"] { grid-column: 1 / -1; display: grid; grid-template-columns: 32% 1fr; }
+  .modulo[data-produto="keylifecycle-p11"] .arte { height: 100%; }
+  .modulo[data-produto="keylifecycle-p11"] .resumo {
+    border-left: none; border-top: 1px solid var(--line); border-radius: 0 1rem 1rem 0;
+  }
+}
 @media (max-width: 1050px) {
   .limite { width: 92%; }
   .barra, .nav { gap: 1.1rem; }
